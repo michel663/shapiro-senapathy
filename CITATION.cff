@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software itself and the algorithm paper listed under references."
+title: "shapiro_senapathy.py: a reference implementation of the Shapiro-Senapathy splice-site score"
+abstract: >-
+  A dependency-free Python implementation of the Shapiro-Senapathy splice-site
+  scoring scheme, with the donor and acceptor nucleotide percentage tables
+  transcribed from the original publication, including the immunoglobulin
+  subtable. Includes a self-test reproducing the worked example given by the
+  original authors.
+type: software
+authors:
+  - family-names: Cogne
+    given-names: Michel
+    orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- votre ORCID
+version: 1.0.0
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/VOTRE-COMPTE/shapiro-senapathy"
+keywords:
+  - splice site
+  - Shapiro-Senapathy
+  - immunoglobulin
+  - IGHG
+references:
+  - type: article
+    title: "RNA splice junctions of different classes of eukaryotes: sequence statistics and functional implications in gene expression"
+    authors:
+      - family-names: Shapiro
+        given-names: Marvin B.
+      - family-names: Senapathy
+        given-names: Periannan
+    journal: "Nucleic Acids Research"
+    volume: 15
+    issue: 17
+    start: 7155
+    end: 7174
+    year: 1987
+    doi: "10.1093/nar/15.17.7155"
