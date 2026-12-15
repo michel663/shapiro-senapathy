@@ -8,7 +8,7 @@ abstract: >-
   subtable. Includes a self-test reproducing the worked example given by the
   original authors.
 type: software
-10.5281/zenodo.25230285
+doi: 10.5281/zenodo.25230285
 authors:
   - family-names: Cogne
     given-names: Michel
