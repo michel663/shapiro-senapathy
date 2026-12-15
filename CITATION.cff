@@ -11,7 +11,7 @@ type: software
 authors:
   - family-names: Cogne
     given-names: Michel
-    orcid: "https://orcid.org/0000-0000-0000-0000"   # <-- votre ORCID
+    orcid: "https://orcid.org/0000-0002-8519-4427"   # <-- votre ORCID
 version: 1.0.0
 date-released: "2026-12-14"
 license: MIT
